@@ -10,5 +10,5 @@ Since jumbojett seems not be able or willing to fix problems with [jumbojett/Ope
 | [169](https://github.com/jumbojett/OpenID-Connect-PHP/issues/169) | | | |
 | [120](https://github.com/jumbojett/OpenID-Connect-PHP/issues/120) | | | |
 | [194](https://github.com/jumbojett/OpenID-Connect-PHP/issues/194) and [PR 195](https://github.com/jumbojett/OpenID-Connect-PHP/pull/195) | | | |
-| [PR 225](https://github.com/jumbojett/OpenID-Connect-PHP/pull/225) | | | This needs to be checked against the spec, should the `openid` scope be added in every case? Regardless of the flow in which the refresh token was obtained in Authorization Code Grant with `openid` scope or Resource Owner Password Credentials Grant? |
+| [PR 225](https://github.com/jumbojett/OpenID-Connect-PHP/pull/225) | ✓ | | This needs to be checked against the spec, should the `openid` scope be added in every case? Regardless of the flow in which the refresh token was obtained in Authorization Code Grant with `openid` scope or Resource Owner Password Credentials Grant? **Rare edge case. Maybe the ROPCG should be removed from the library.** |
 | [206](https://github.com/jumbojett/OpenID-Connect-PHP/issues/206) and [PR 245](https://github.com/jumbojett/OpenID-Connect-PHP/pull/245) | | | Check if this should be applied to every token request routine. |
