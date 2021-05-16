@@ -6,7 +6,7 @@ Since jumbojett seems not be able or willing to fix problems with [jumbojett/Ope
 | [255](https://github.com/jumbojett/OpenID-Connect-PHP/issues/255) and [PR 251](https://github.com/jumbojett/OpenID-Connect-PHP/pull/251) | ✓ | | |
 | [PR 178](https://github.com/jumbojett/OpenID-Connect-PHP/pull/178) and [PR 127](https://github.com/jumbojett/OpenID-Connect-PHP/pull/127) | ✓ | | |
 | [PR 179](https://github.com/jumbojett/OpenID-Connect-PHP/pull/179) | ✓ | | |
-| [206](https://github.com/jumbojett/OpenID-Connect-PHP/issues/206) and [PR 245](https://github.com/jumbojett/OpenID-Connect-PHP/pull/245), [PR 215](https://github.com/jumbojett/OpenID-Connect-PHP/pull/215) | | | |
+| [206](https://github.com/jumbojett/OpenID-Connect-PHP/issues/206) and [PR 245](https://github.com/jumbojett/OpenID-Connect-PHP/pull/245), [PR 215](https://github.com/jumbojett/OpenID-Connect-PHP/pull/215) | | | As of 1.1.2, the algorithm to determine if `client_secret_basic` or `client_secret_post` will be used for authentication in `refreshToken()` and `requestClientCredentialsToken()` is now the same like in `requestTokens()`. |
 | [169](https://github.com/jumbojett/OpenID-Connect-PHP/issues/169) | | | |
 | [120](https://github.com/jumbojett/OpenID-Connect-PHP/issues/120) | | | |
 | [194](https://github.com/jumbojett/OpenID-Connect-PHP/issues/194) and [PR 195](https://github.com/jumbojett/OpenID-Connect-PHP/pull/195) | | | |
